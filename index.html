@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de moedas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container-pai">
+    <h1>Conversor de Moedas</h1>
+    <h2>Cotação via API REST (AwesomeAPI)</h2>
+    <label id="label-reais" for="valorReais">Valor em Reais (BRL)</label>
+    <input type="text" id="valorReais" placeholder="R$">
+    <label id="label-moedas" for="moedas">Converter para: </label>
+    <select name="tiposMoedas" id="moedas">
+      <option value="dolar">Dólar (USD)</option>
+      <option value="euro">Euro (EUR)</option>
+    </select>
+    <button type="button" id="botao">Converter</button>
+    <div id="resultado"></div>
+    <div class="box-cotacoes">
+      <div id="cotacaoDolar"></div>
+      <div id="cotacaoEuro"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
