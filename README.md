@@ -4,7 +4,7 @@ Aplicação web desenvolvida para converter valores em Reais (BRL) para Dólar (
 
 # 🚀 Portfólio Pessoal | Marcus Adamussi
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-brightgreen?style=for-the-badge&logo=github)]([https://MarcusAdamussi.github.io/portfolio/](https://marcusadamussi.github.io/Conversor-de-moeda/))
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-brightgreen?style=for-the-badge&logo=github)](https://marcusadamussi.github.io/Conversor-de-moeda/)
 
 
 ## 💻 Sobre o Projeto
