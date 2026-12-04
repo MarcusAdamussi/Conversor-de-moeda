@@ -2,8 +2,10 @@
 
 Aplicação web desenvolvida para converter valores em Reais (BRL) para Dólar (USD) e Euro (EUR), com foco prático no consumo de APIs REST, carregamento inicial de cotações e manipulação assíncrona de dados em JSON.
 
-<!-- Se publicar via GitHub Pages, descomente e preencha a linha abaixo: -->
-<!-- 📌 **Acesse o projeto ao vivo:** https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/ -->
+# 🚀 Portfólio Pessoal | Marcus Adamussi
+
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-brightgreen?style=for-the-badge&logo=github)]([https://MarcusAdamussi.github.io/portfolio/](https://marcusadamussi.github.io/Conversor-de-moeda/))
+
 
 ## 💻 Sobre o Projeto
 Este projeto tem como objetivo consolidar os conceitos de integração entre o Front-End e serviços externos utilizando JavaScript puro. A interface exibe as cotações do dólar e do euro já ao carregar a página, valida o valor digitado pelo usuário e realiza a conversão de forma prática a partir de dados retornados pela AwesomeAPI.
